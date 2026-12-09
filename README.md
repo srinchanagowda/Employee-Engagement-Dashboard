@@ -1,5 +1,5 @@
 # Employee Engagement, Satisfaction & Burnout Diagnostics
-
+<https://employee-engagement-dashboard-byzfn55tozzapph72gcrxcu.streamlit.app/>
 An early-warning people-analytics dashboard for **Palo Alto Networks** (Streamlit + Plotly + scikit-learn). It detects declining engagement and burnout risk from routine HR data so managers can act before employees resign.
 
 > **Data note:** the app analyses the supplied 1,470-row, 31-column workforce file. Findings describe that file and are cross-sectional associations, not causal effects. Validate on live HR data before operational use.
@@ -75,4 +75,4 @@ Cross-sectional data, binary attrition without timing, proxy burnout rule, binar
 
 ## License
 
-Choose a licence (for example MIT) and add a `LICENSE` file. Do not commit real employee data to a public repository.
+MIT license approved.
